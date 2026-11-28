@@ -1,0 +1,14 @@
+# Scanzy
+
+> Scanzy is a free QR code generator. Create custom QR codes for links, text, Wi-Fi, contacts, email and phone numbers. No sign-up, no watermark, no expiry, no tracking. Codes are made entirely in the browser; nothing is uploaded. Downloads: PNG and SVG.
+
+## Key pages
+
+- [Scanzy — Free QR Code Generator](https://scanzy.vercel.app/): the generator
+
+## Facts
+
+- Free forever, no account, no scan limit, free for commercial use.
+- Static QR codes: the destination is baked into the code, so codes never expire.
+- Custom colours, dot and corner shapes, six ready-made styles.
+- Private by design: all processing happens client-side.
